@@ -48,22 +48,10 @@ const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
 
 
-// Prepare a quote request in the visitor's email application.
-const quoteForm = document.querySelector("#quote-form");
+// The quote form is submitted through FormSubmit to the company email.
+const quoteForm = document.querySelector('#quote-form');
 if (quoteForm) {
-  quoteForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    if (!quoteForm.reportValidity()) return;
-    const data = new FormData(quoteForm);
-    const subject = encodeURIComponent("Demande de devis — LG Engineering Group");
-    const body = encodeURIComponent(
-      "Nouvelle demande de devis\n\n" +
-      "Nom : " + data.get("name") + "\n" +
-      "E-mail : " + data.get("email") + "\n" +
-      "Téléphone : " + data.get("phone") + "\n" +
-      "Département : " + data.get("department") + "\n\n" +
-      "Description du projet :\n" + data.get("message")
-    );
-    window.location.href = "mailto:longeshaandy@gmail.com?subject=" + subject + "&body=" + body;
+  quoteForm.addEventListener('submit', (event) => {
+    if (!quoteForm.reportValidity()) event.preventDefault();
   });
 }
