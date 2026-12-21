@@ -112,3 +112,28 @@
 
 /* Photographic gallery and compact quote form */
 .gallery-grid{align-items:stretch}.gallery-card{display:flex;flex-direction:column}.gallery-photo{display:block;width:100%;height:225px;object-fit:cover;background:#e8eef3}.gallery-image-link{display:block;position:relative;overflow:hidden}.gallery-image-link .gallery-photo{transition:transform .45s ease}.gallery-image-link:hover .gallery-photo{transform:scale(1.035)}.gallery-project-link{position:absolute;right:12px;bottom:12px;padding:9px 12px;background:rgba(7,27,51,.9);color:#fff;font-size:10px;font-weight:700}.gallery-caption{flex:1}.quote-form-wrap{max-width:680px;margin-top:28px;padding:23px 25px}.quote-form-heading h3{font-size:21px;margin:8px 0 5px}.quote-form-heading p{font-size:11px;margin:0}.quote-form{gap:11px 14px;margin-top:16px}.quote-form label{gap:6px;font-size:10px}.quote-form input,.quote-form select,.quote-form textarea{padding:10px 12px;font-size:11px}.quote-form textarea{min-height:78px;max-height:130px}.quote-form .form-message{grid-column:1/-1}.quote-form .form-submit{padding:12px 17px;font-size:11px}.quote-form .form-disclaimer{font-size:9px}@media(max-width:650px){.gallery-photo{height:205px}.quote-form-wrap{padding:18px 15px;margin-top:22px}.quote-form{gap:10px}.quote-form textarea{min-height:72px}}
+
+
+/* Photo gallery and compact quote form */
+.gallery-grid{align-items:stretch}
+.gallery-card{grid-column:span 2;min-width:0;background:#fff;border:1px solid #e7edf2;overflow:hidden}
+.gallery-card:nth-child(4){grid-column:2/span 2}
+.gallery-card:nth-child(5){grid-column:4/span 2}
+.gallery-photo{display:block;width:100%;height:220px;object-fit:cover;transition:transform .45s ease}
+.gallery-card:hover .gallery-photo{transform:scale(1.035)}
+.gallery-image-link{display:block;position:relative;overflow:hidden}
+.gallery-project-link{position:absolute;right:14px;bottom:14px;padding:9px 12px;background:var(--cyan);color:var(--navy);font-size:10px;font-weight:700}
+.gallery-caption{background:#fff}
+.gallery-caption .project-link{display:inline-block;margin-top:12px;color:var(--blue);font-size:10px;font-weight:700}
+.form-honey{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;opacity:0!important}
+.quote-form-wrap{max-width:680px;margin-top:32px;padding:24px 26px}
+.quote-form-heading h3{font-size:21px;margin:8px 0 5px}
+.quote-form-heading p{font-size:11px;margin-bottom:10px}
+.quote-form{gap:11px 14px;margin-top:16px}
+.quote-form label{gap:5px;font-size:9px}
+.quote-form input,.quote-form select,.quote-form textarea{padding:10px 12px;font-size:11px}
+.quote-form textarea{min-height:82px}
+.form-submit{padding:12px 16px;font-size:11px}
+.form-disclaimer{font-size:8px}
+@media(max-width:800px){.gallery-card,.gallery-card:nth-child(4),.gallery-card:nth-child(5){grid-column:auto}}
+@media(max-width:650px){.gallery-grid{grid-template-columns:1fr}.gallery-card:last-child{grid-column:auto}.gallery-photo{height:200px}.quote-form-wrap{padding:18px 15px;margin-top:24px}.quote-form{grid-template-columns:1fr;gap:10px}.quote-form .form-message,.form-disclaimer{grid-column:1}.quote-form textarea{min-height:75px}}
